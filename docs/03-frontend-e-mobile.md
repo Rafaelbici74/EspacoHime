@@ -13,6 +13,7 @@
 - Use grid/flex, unidades relativas e limites de largura; evite larguras rígidas que causem overflow.
 - Teste pelo menos 320 px, 375–390 px, tablet e desktop largo.
 - Revise navegação móvel com teclado e toque, quebras de texto, cards de serviços, preços, fotos e rodapé.
+- Na seção de agendamento, mantenha a foto de apresentação junto ao título no desktop e antes das opções de serviço em telas menores.
 - Não dependa de hover; ofereça equivalentes para toque, foco e teclado.
 - Use `100svh` somente com fallback/alternativa adequada para barras móveis e respeite orientação e zoom.
 - Evite deslocamento de layout: declare `width`/`height` ou `aspect-ratio` em imagens.
