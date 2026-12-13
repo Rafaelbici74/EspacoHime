@@ -13,6 +13,8 @@ Inclui navegação responsiva, galeria com as imagens de `referencias/`, serviç
 
 A seção do Instagram é uma galeria editorial local, com imagens distintas das outras áreas e link para o perfil oficial. Não busca publicações em tempo real; a grade pode receber as próximas fotos enviadas sem repetir imagens já usadas no site.
 
+A logo oficial está no cabeçalho e no rodapé. A interface usa rosa e tons neutros; elementos visuais não devem cobrir textos ou ações.
+
 ## Estrutura
 
 - `index.html`, `styles.css`, `script.js`: protótipo web estático.

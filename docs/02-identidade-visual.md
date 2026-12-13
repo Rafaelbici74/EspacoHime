@@ -11,9 +11,9 @@ Editorial, delicada e contemporânea: espaço em branco, tipografia expressiva, 
 - Fundo claro: `#FBF8F4` / `#FFFDFA`.
 - Texto principal: `#302423`.
 - Texto secundário: `#776A67`.
-- Verde de contraste para Instagram: `#335747`.
 
 Defina cores como propriedades CSS customizadas em `:root`. Não espalhe valores de marca sem token; introduza um token novo somente para um papel visual distinto. Verifique contraste do texto e estados interativos, especialmente sobre rosa.
+Use a logo oficial `Logo-Maria-Luiza-Lopes-3.png` no cabeçalho e no rodapé. Mantenha rosa, tons claros e neutros escuros; não introduza verde.
 
 ## Tipografia
 
@@ -24,15 +24,17 @@ Defina cores como propriedades CSS customizadas em `:root`. Não espalhe valores
 
 ## Forma e ritmo
 
-- Prefira cantos retos ou discretos; círculos ficam reservados a selos ou ícones pontuais.
+- Prefira cantos retos ou discretos. Evite selos circulares sobre fotos e elementos decorativos sem função.
 - Use filetes finos, composição assimétrica controlada e espaçamento generoso.
 - Mantenha uma largura de conteúdo consistente, grids alinhados e respiros proporcionais.
+- Não sobreponha textos, botões ou imagens; use legendas em fotos apenas quando houver contraste e espaço livre.
 - Botões precisam de área de toque adequada, foco visível e texto de ação inequívoco.
 - Evite sombras fortes, bordas arredondadas em excesso, carrosséis automáticos e animações que prejudiquem leitura.
 
 ## Fotografia
 
 - A fotografia é conteúdo central: escolha imagens nítidas, preservando a cor real do trabalho.
+- Evite sobreposições translúcidas de fotos e marcas d'água decorativas sem propósito.
 - Combine imagens da profissional com imagens de unhas em áreas e proporções diferentes; nunca deixe uma foto isolada sem função ou contexto.
 - Use cada arquivo de imagem uma única vez no site. Se uma foto já aparece no portfólio ou em outra seção, escolha outra imagem para a galeria do Instagram.
 - Use `object-fit: cover` apenas com crop deliberado, `object-position` revisado por imagem e proporções estáveis.

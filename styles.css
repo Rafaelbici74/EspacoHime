@@ -8,7 +8,6 @@
   --ink: #302423;
   --muted: #776a67;
   --line: #e8dfda;
-  --green: #335747;
   --serif: "Playfair Display", Georgia, serif;
   --sans: "DM Sans", Arial, sans-serif;
   --content: 1240px;
@@ -125,28 +124,18 @@ button:focus-visible {
 }
 
 .wordmark {
-  display: inline-flex;
-  flex-direction: column;
-  align-items: flex-start;
-  color: var(--ink);
-  line-height: 1;
-  text-decoration: none;
+  display: block;
+  width: clamp(138px, 13vw, 174px);
+  height: 66px;
+  flex: 0 0 auto;
+  overflow: hidden;
+  background: var(--pink);
 }
 
-.wordmark__name {
-  font-family: var(--serif);
-  font-size: 29px;
-  letter-spacing: -.055em;
-}
-
-.wordmark__name strong {
-  font-weight: 500;
-}
-
-.wordmark__caption {
-  margin-top: 6px;
-  font-size: 8px;
-  letter-spacing: .23em;
+.wordmark__logo {
+  height: 100%;
+  object-fit: cover;
+  object-position: center;
 }
 
 .site-nav {
@@ -300,12 +289,12 @@ h2 em {
 }
 
 .button--light {
-  border: 1px solid rgba(255, 255, 255, .7);
-  color: white;
+  border: 1px solid var(--pink-deep);
+  color: var(--ink);
 }
 
 .button--light:hover {
-  background: white;
+  background: var(--pink);
   color: var(--ink);
 }
 
@@ -324,36 +313,6 @@ h2 em {
 
 .text-link:hover span {
   transform: translate(3px, -2px);
-}
-
-.hero__note {
-  display: flex;
-  align-items: center;
-  gap: 13px;
-  margin-top: 57px;
-}
-
-.hero__note-mark {
-  display: grid;
-  width: 38px;
-  height: 38px;
-  place-items: center;
-  border: 1px solid #dab8bc;
-  border-radius: 50%;
-  color: #ae667c;
-  font-size: 19px;
-}
-
-.hero__note p {
-  margin: 0;
-  color: var(--muted);
-  font-size: 10px;
-  line-height: 1.7;
-}
-
-.hero__note strong {
-  color: var(--ink);
-  font-weight: 600;
 }
 
 .hero__visual {
@@ -404,44 +363,6 @@ h2 em {
   font-size: 12px;
   letter-spacing: 0;
   text-transform: none;
-}
-
-.hero__seal {
-  position: absolute;
-  z-index: 1;
-  right: -2px;
-  bottom: 44px;
-  display: grid;
-  width: 106px;
-  height: 106px;
-  align-content: center;
-  justify-items: center;
-  gap: 0;
-  border-radius: 50%;
-  background: var(--pink);
-  color: var(--ink);
-  text-align: center;
-}
-
-.hero__seal span:first-child {
-  font-size: 17px;
-  line-height: 1.1;
-}
-
-.hero__seal span:last-child {
-  font-size: 7px;
-  letter-spacing: .13em;
-  line-height: 1.55;
-}
-
-.hero__side-note {
-  position: absolute;
-  top: 24%;
-  right: -5px;
-  color: #806b68;
-  font-size: 8px;
-  letter-spacing: .18em;
-  writing-mode: vertical-rl;
 }
 
 .hero__scroll {
@@ -617,22 +538,6 @@ h2 em {
   object-position: 50% 42%;
 }
 
-.about__image .about__portrait {
-  z-index: 1;
-  top: auto;
-  right: -3%;
-  bottom: -5%;
-  left: auto;
-  width: 57%;
-  height: 86%;
-  object-fit: contain;
-  object-position: center bottom;
-  mix-blend-mode: screen;
-  opacity: .42;
-  filter: brightness(.65) contrast(1.15) drop-shadow(0 12px 18px rgba(48, 36, 35, .15));
-  pointer-events: none;
-}
-
 .about__image-tag {
   position: absolute;
   bottom: 20px;
@@ -666,18 +571,6 @@ h2 em {
 
 .about__copy .text-link {
   margin-top: 29px;
-}
-
-.about__decor {
-  position: absolute;
-  right: -8px;
-  bottom: -73px;
-  color: rgba(189, 113, 136, .08);
-  font-family: var(--serif);
-  font-size: clamp(150px, 22vw, 330px);
-  letter-spacing: -.09em;
-  line-height: 1;
-  pointer-events: none;
 }
 
 .services {
@@ -840,8 +733,8 @@ h2 em {
   align-items: center;
   gap: clamp(35px, 7vw, 100px);
   padding: 84px var(--gutter) 76px;
-  background: var(--green);
-  color: #fff9f4;
+  background: var(--pink-pale);
+  color: var(--ink);
 }
 
 .instagram__intro {
@@ -850,17 +743,17 @@ h2 em {
 }
 
 .instagram .eyebrow {
-  color: #e8c9cd;
+  color: var(--pink-deep);
 }
 
 .instagram h2 em {
-  color: var(--pink);
+  color: var(--pink-deep);
 }
 
 .instagram__intro > p:not(.eyebrow) {
   max-width: 340px;
   margin: 19px 0 24px;
-  color: #d8e0d9;
+  color: var(--muted);
   font-size: 12px;
 }
 
@@ -874,7 +767,7 @@ h2 em {
 .instagram-tile {
   position: relative;
   overflow: hidden;
-  background: #9c8b7e;
+  background: var(--pink);
 }
 
 .instagram-tile--large {
@@ -903,7 +796,7 @@ h2 em {
 .instagram__disclaimer {
   grid-column: 2;
   margin: -35px 0 0;
-  color: #d8e0d9;
+  color: var(--muted);
   font-size: 9px;
 }
 
@@ -1016,11 +909,6 @@ h2 em {
   color: var(--pink-deep);
 }
 
-.booking-dialog__card .eyebrow > span:last-child {
-  margin-left: 5px;
-  font-size: 13px;
-}
-
 .booking-dialog h2 {
   position: relative;
   margin: 0;
@@ -1088,42 +976,14 @@ h2 em {
   font-size: 10px;
 }
 
-.booking-dialog__flower {
-  position: absolute;
-  right: 22px;
-  bottom: -27px;
-  color: rgba(216, 124, 155, .22);
-  font-size: 92px;
-  pointer-events: none;
-}
-
 .site-footer {
   display: grid;
   min-height: 105px;
-  grid-template-columns: 1fr 1fr 1fr auto;
+  grid-template-columns: 1fr 1fr auto;
   align-items: center;
   gap: 20px;
   padding: 20px var(--gutter);
   background: var(--paper);
-}
-
-.wordmark--footer .wordmark__name {
-  font-size: 23px;
-}
-
-.wordmark--footer .wordmark__caption {
-  font-size: 7px;
-}
-
-.site-footer p {
-  margin: 0;
-  color: var(--muted);
-  font-size: 10px;
-}
-
-.site-footer p span {
-  padding-left: 4px;
-  color: var(--pink-deep);
 }
 
 .site-footer__copyright {
@@ -1162,12 +1022,6 @@ h2 em {
 
   .hero__visual {
     width: 100%;
-  }
-
-  .hero__seal {
-    right: -6px;
-    width: 88px;
-    height: 88px;
   }
 
   .portfolio-grid {
@@ -1242,12 +1096,9 @@ h2 em {
     padding-left: var(--gutter);
   }
 
-  .wordmark__name {
-    font-size: 25px;
-  }
-
-  .wordmark__caption {
-    font-size: 7px;
+  .wordmark {
+    width: 132px;
+    height: 54px;
   }
 
   .menu-toggle {
@@ -1359,10 +1210,6 @@ h2 em {
     font-size: 10px;
   }
 
-  .hero__note {
-    margin-top: 23px;
-  }
-
   .hero__visual {
     width: calc(100% - 13px);
     max-width: 390px;
@@ -1382,22 +1229,6 @@ h2 em {
 
   .hero__frame img {
     object-position: 69% 50%;
-  }
-
-  .hero__seal {
-    right: -3px;
-    bottom: 22px;
-    width: 78px;
-    height: 78px;
-  }
-
-  .hero__seal span:last-child {
-    font-size: 6px;
-  }
-
-  .hero__side-note {
-    right: -5px;
-    font-size: 7px;
   }
 
   .hero__scroll {
@@ -1489,13 +1320,6 @@ h2 em {
     object-position: 50% 38%;
   }
 
-  .about__image .about__portrait {
-    right: -1%;
-    bottom: -4%;
-    width: 58%;
-    height: 88%;
-  }
-
   .about__copy {
     padding: 43px var(--gutter) 50px;
   }
@@ -1503,12 +1327,6 @@ h2 em {
   .about__copy > p:not(.eyebrow) {
     margin-top: 18px;
     font-size: 12px;
-  }
-
-  .about__decor {
-    right: -7px;
-    bottom: -28px;
-    font-size: 145px;
   }
 
   .services {
@@ -1663,14 +1481,9 @@ h2 em {
     padding: 23px var(--gutter);
   }
 
-  .site-footer p {
-    justify-self: end;
-    text-align: right;
-  }
-
   .site-footer__copyright {
-    justify-self: end;
-    text-align: right;
+    grid-column: 1 / -1;
+    justify-self: start;
   }
 }
 
