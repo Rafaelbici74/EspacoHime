@@ -3,8 +3,7 @@
   --pink: #f5b4c9;
   --pink-deep: #d87c9b;
   --pink-pale: #fbe7ed;
-  --cream: #fbf8f4;
-  --paper: #fffdfa;
+  --paper: #ffffff;
   --ink: #302423;
   --muted: #776a67;
   --line: #e8dfda;
@@ -146,9 +145,7 @@ button:focus-visible {
   align-items: center;
   overflow: hidden;
   padding: 38px var(--gutter) 88px;
-  background:
-    radial-gradient(ellipse at 87% 14%, rgba(245, 180, 201, .2), transparent 33%),
-    var(--cream);
+  background: var(--pink-pale);
 }
 
 .hero__copy {
@@ -288,7 +285,7 @@ h2 em {
   width: 100%;
   aspect-ratio: .91;
   overflow: hidden;
-  background: #e7d8d2;
+  background: var(--paper);
 }
 
 .hero__frame::after {
@@ -484,14 +481,14 @@ h2 em {
   grid-template-columns: 1fr 1fr;
   align-items: center;
   overflow: hidden;
-  background: #f6e8e4;
+  background: var(--paper);
 }
 
 .about__image {
   position: relative;
   height: clamp(390px, 42vw, 520px);
   overflow: hidden;
-  background: #d9c3ba;
+  background: var(--pink-pale);
 }
 
 .about__image img {
@@ -537,7 +534,7 @@ h2 em {
 }
 
 .services {
-  padding-block: var(--section-space);
+  background: var(--pink-pale);
 }
 
 .section-heading--center {
@@ -570,10 +567,6 @@ h2 em {
   padding: 27px 28px 25px;
   border: 1px solid var(--line);
   background: var(--paper);
-}
-
-.service-group--makeup {
-  background: var(--cream);
 }
 
 .service-group__top {
@@ -696,7 +689,7 @@ h2 em {
   align-items: center;
   gap: clamp(35px, 7vw, 100px);
   padding: 84px var(--gutter) 76px;
-  background: var(--pink-pale);
+  background: var(--paper);
   color: var(--ink);
 }
 
@@ -725,7 +718,7 @@ h2 em {
 .instagram-tile {
   position: relative;
   overflow: hidden;
-  background: var(--pink);
+  background: var(--pink-pale);
 }
 
 .instagram-tile--large {
@@ -867,7 +860,7 @@ h2 em {
   position: relative;
   overflow: hidden;
   padding: 38px clamp(24px, 7vw, 48px) 32px;
-  background: linear-gradient(145deg, #fffdfa 0%, #fff8f8 65%, #fbe7ed 100%);
+  background: linear-gradient(145deg, var(--paper) 0%, var(--pink-pale) 100%);
 }
 
 .booking-dialog__card::before {
@@ -974,7 +967,7 @@ h2 em {
   align-items: center;
   gap: 20px;
   padding: 20px var(--gutter);
-  background: var(--paper);
+  background: var(--pink);
 }
 
 .site-footer__copyright {
@@ -1294,7 +1287,7 @@ h2 em {
     font-size: 12px;
   }
 
-  .services {
+  .services__content {
     padding-block: var(--section-space);
   }
 

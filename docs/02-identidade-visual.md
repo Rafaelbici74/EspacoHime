@@ -8,12 +8,13 @@ Editorial, delicada e contemporânea: espaço em branco, tipografia expressiva, 
 
 - Cor principal da marca: `#F5B4C9`.
 - Rosa profundo de apoio: `#D87C9B`.
-- Fundo claro: `#FBF8F4` / `#FFFDFA`.
+- Fundo branco: `#FFFFFF`.
+- Fundo rosa claro: `#FBE7ED`.
 - Texto principal: `#302423`.
 - Texto secundário: `#776A67`.
 
 Defina cores como propriedades CSS customizadas em `:root`. Não espalhe valores de marca sem token; introduza um token novo somente para um papel visual distinto. Verifique contraste do texto e estados interativos, especialmente sobre rosa.
-Use a marca combinada `Marca-d-agua-Maria-Luiza-Lopesx-2-semfundo.png` no cabeçalho e no rodapé. Como a marca é branca e transparente, mantenha fundo rosa `#F5B4C9` nessas áreas para garantir contraste. Não use logos adicionais na seção de serviços. Mantenha rosa, tons claros e neutros escuros; não introduza verde.
+Alterne o fundo das seções principais entre rosa claro e branco: hero (rosa claro), portfólio (branco), serviços (rosa claro), Instagram (branco), contato (rosa claro) e apresentação profissional (branco). O cabeçalho e o rodapé usam o mesmo rosa `#F5B4C9`. Use a marca combinada `Marca-d-agua-Maria-Luiza-Lopesx-2-semfundo.png` nessas áreas para manter contraste com o fundo rosa. Não use logos adicionais na seção de serviços.
 
 ## Tipografia
 

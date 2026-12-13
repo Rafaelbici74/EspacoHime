@@ -13,7 +13,7 @@ Inclui navegação responsiva, carrossel manual de portfólio com três fotos po
 
 A seção do Instagram é uma galeria editorial local, com imagens distintas das outras áreas e link para o perfil oficial. Não busca publicações em tempo real; a grade pode receber as próximas fotos enviadas sem repetir imagens já usadas no site.
 
-A logo combinada de mão e escrita aparece no cabeçalho rosa e no rodapé, com o fundo rosa preservando o contraste da marca branca. A seção de contato reúne WhatsApp, Instagram, horário e endereço; a apresentação da profissional vem logo depois. A interface usa rosa e tons neutros; elementos visuais não devem cobrir textos ou ações.
+A logo combinada de mão e escrita aparece no cabeçalho e no rodapé, ambos em rosa. As seções alternam entre branco e rosa claro; a seção de contato reúne WhatsApp, Instagram, horário e endereço, seguida pela apresentação da profissional. Elementos visuais não devem cobrir textos ou ações.
 
 ## Estrutura
 
