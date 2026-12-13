@@ -13,7 +13,7 @@ Editorial, delicada e contemporânea: espaço em branco, tipografia expressiva, 
 - Texto secundário: `#776A67`.
 
 Defina cores como propriedades CSS customizadas em `:root`. Não espalhe valores de marca sem token; introduza um token novo somente para um papel visual distinto. Verifique contraste do texto e estados interativos, especialmente sobre rosa.
-Use a logo escrita `Logo-Maria-Luiza-Lopes-3.png` e o símbolo da mão `Logo-Maria-Luiza-Lopes-1.png` juntos no cabeçalho; a logo escrita também aparece no rodapé. Não use o símbolo da mão na seção de serviços. Mantenha rosa, tons claros e neutros escuros; não introduza verde.
+Use a marca combinada `Marca-d-agua-Maria-Luiza-Lopesx-2-semfundo.png` no cabeçalho e no rodapé. Como a marca é branca e transparente, mantenha fundo rosa `#F5B4C9` nessas áreas para garantir contraste. Não use logos adicionais na seção de serviços. Mantenha rosa, tons claros e neutros escuros; não introduza verde.
 
 ## Tipografia
 
@@ -36,6 +36,7 @@ Use a logo escrita `Logo-Maria-Luiza-Lopes-3.png` e o símbolo da mão `Logo-Mar
 - A fotografia é conteúdo central: escolha imagens nítidas, preservando a cor real do trabalho.
 - Evite sobreposições translúcidas de fotos e marcas d'água decorativas sem propósito.
 - Combine imagens da profissional com imagens de unhas em áreas e proporções diferentes; nunca deixe uma foto isolada sem função ou contexto.
+- Na galeria do Instagram, use o retrato com fundo `referencias/ftProfissionalComFundo/Retrato_Nail_Designer.png` no lugar da imagem de fundo preto e revise seu recorte vertical em telas pequenas.
 - Use cada arquivo de imagem uma única vez no site. Se uma foto já aparece no portfólio ou em outra seção, escolha outra imagem para a galeria do Instagram.
 - Use `object-fit: cover` apenas com crop deliberado, `object-position` revisado por imagem e proporções estáveis.
 - Registre `alt` contextual para imagens informativas; para imagens puramente decorativas use `alt=""`.

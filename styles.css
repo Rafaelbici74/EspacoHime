@@ -83,36 +83,23 @@ button:focus-visible {
   align-items: center;
   justify-content: space-between;
   padding: 0 var(--gutter);
-  background: var(--paper);
-}
-
-.brand-lockup {
-  display: flex;
-  align-items: center;
-  gap: 10px;
-  text-decoration: none;
-}
-
-.brand-lockup__symbol {
-  width: 52px;
-  height: 52px;
-  flex: 0 0 auto;
-  object-fit: cover;
+  background: var(--pink);
 }
 
 .wordmark {
   display: block;
-  width: clamp(138px, 13vw, 174px);
-  height: 66px;
+  width: clamp(140px, 14vw, 175px);
+  aspect-ratio: 1.45;
   flex: 0 0 auto;
   overflow: hidden;
   background: var(--pink);
 }
 
 .wordmark__logo {
-  height: 100%;
-  object-fit: cover;
-  object-position: center;
+  display: block;
+  width: 100%;
+  height: auto;
+  transform: translateY(-17.3%);
 }
 
 .site-nav {
@@ -549,10 +536,6 @@ h2 em {
   margin-top: 13px;
 }
 
-.about__copy .text-link {
-  margin-top: 29px;
-}
-
 .services {
   padding-block: var(--section-space);
 }
@@ -753,6 +736,10 @@ h2 em {
   height: 100%;
   object-fit: cover;
   transition: transform .4s ease;
+}
+
+.instagram-tile--portrait img {
+  object-position: center 31%;
 }
 
 .instagram-tile:hover img {
@@ -1083,32 +1070,17 @@ h2 em {
   }
 
   html {
-    scroll-padding-top: 72px;
+    scroll-padding-top: 100px;
   }
 
   .site-header {
-    min-height: 70px;
+    min-height: 100px;
     padding-right: var(--gutter);
     padding-left: var(--gutter);
   }
 
   .wordmark {
-    width: 132px;
-    height: 54px;
-  }
-
-  .brand-lockup {
-    gap: 8px;
-  }
-
-  .brand-lockup__symbol {
-    width: 42px;
-    height: 42px;
-  }
-
-  .brand-lockup .wordmark {
-    width: 116px;
-    height: 48px;
+    width: 140px;
   }
 
   .menu-toggle {
