@@ -37,21 +37,24 @@ function whatsappUrl(message) {
 
 function bookingMessage(service, kind, option, price) {
   if (kind === "quote") {
-    const startingPrice = price ? ` Vi que começa em ${price.replace(/^A partir de\s*/i, "")}.` : "";
-    return `Oi, Maria Luiza! Tudo bem? Queria um orçamento para ${service.toLowerCase()}.${startingPrice} Posso te contar a ideia para você me orientar?`;
+    const startingPrice = price ? ` Os valores começam em ${price.replace(/^A partir de\s*/i, "")}.` : "";
+    return `Oii, Maria Luiza! Tudo bem? 💕 Estou sonhando com uma ${service.toLowerCase()} e queria conversar sobre uma ideia que tive.${startingPrice} Posso te contar a proposta para você me ajudar com um orçamento? ✨`;
   }
 
   if (kind === "maintenance") {
     const startingPrice = price.replace(/^A partir de\s*/i, "");
-    return `Oi, Maria Luiza! Tudo bem? Queria agendar a manutenção do meu alongamento decorado. Vi que começa em ${startingPrice} e varia conforme os detalhes. Tem algum horário livre?`;
+    return `Oii, Maria Luiza! Tudo bem? 💕 Queria agendar a manutenção do meu alongamento decorado para deixar minhas unhas lindas de novo. Vi que começa em ${startingPrice} e o valor varia conforme os detalhes. Posso te mandar uma foto para você avaliar? Tem algum horarinho disponível? ✨`;
   }
 
+  const serviceName = service.toLowerCase().startsWith("hand spa")
+    ? service.replace(/\s+-\s+/g, " — ")
+    : service.toLowerCase();
   const details = [option && option.toLowerCase(), price].filter(Boolean).join(" · ");
   const detailText = details ? ` (${details})` : "";
-  const servicePhrase = service.toLowerCase().startsWith("maquiagem")
-    ? `uma ${service.toLowerCase()}`
-    : `um ${service.toLowerCase()}`;
-  return `Oi, Maria Luiza! Tudo bem? Queria agendar ${servicePhrase}${detailText}. Tem algum horário livre?`;
+  const servicePhrase = serviceName.toLowerCase().startsWith("maquiagem")
+    ? `uma ${serviceName}`
+    : `um ${serviceName}`;
+  return `Oii, Maria Luiza! Tudo bem? 💕 Fiquei com muita vontade de fazer ${servicePhrase}${detailText}. Você teria um horarinho disponível para mim? ✨`;
 }
 
 const bookingDialog = document.querySelector(".booking-dialog");
