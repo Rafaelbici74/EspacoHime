@@ -25,6 +25,7 @@
 - Mantenha contraste verificável, texto ampliável, navegação por teclado e áreas de toque confortáveis.
 - Respeite `prefers-reduced-motion`; animação não pode ser requisito para compreender conteúdo.
 - Escreva texto alternativo que descreva o conteúdo sem adivinhar o que a fotografia não mostra.
+- Carrosséis devem ter controles de teclado/toque, estado anunciado por tecnologia assistiva, quantidade visível coerente e nenhuma reprodução automática.
 
 ## Imagens e performance
 

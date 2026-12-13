@@ -37,18 +37,21 @@ function whatsappUrl(message) {
 
 function bookingMessage(service, kind, option, price) {
   if (kind === "quote") {
-    const startingPrice = price ? ` Sei que o valor começa em ${price.replace(/^A partir de\s*/i, "")}.` : "";
-    return `Olá, Maria Luiza! Gostaria de solicitar um orçamento personalizado para ${service}.${startingPrice} Poderia me orientar sobre a proposta, a complexidade e os materiais? Também gostaria de consultar horários disponíveis.`;
+    const startingPrice = price ? ` Vi que começa em ${price.replace(/^A partir de\s*/i, "")}.` : "";
+    return `Oi, Maria Luiza! Tudo bem? Queria um orçamento para ${service.toLowerCase()}.${startingPrice} Posso te contar a ideia para você me orientar?`;
   }
 
   if (kind === "maintenance") {
     const startingPrice = price.replace(/^A partir de\s*/i, "");
-    return `Olá, Maria Luiza! Gostaria de consultar a manutenção de alongamento decorado. Sei que o valor começa em ${startingPrice} e varia conforme os detalhes escolhidos. Poderia me passar os horários disponíveis?`;
+    return `Oi, Maria Luiza! Tudo bem? Queria agendar a manutenção do meu alongamento decorado. Vi que começa em ${startingPrice} e varia conforme os detalhes. Tem algum horário livre?`;
   }
 
-  const choice = option ? `, na modalidade ${option.toLowerCase()}` : "";
-  const priceText = price ? ` (valor informado: ${price})` : "";
-  return `Olá, Maria Luiza! Gostaria de agendar ${service}${choice}${priceText}. Poderia me enviar os horários disponíveis?`;
+  const details = [option && option.toLowerCase(), price].filter(Boolean).join(" · ");
+  const detailText = details ? ` (${details})` : "";
+  const servicePhrase = service.toLowerCase().startsWith("maquiagem")
+    ? `uma ${service.toLowerCase()}`
+    : `um ${service.toLowerCase()}`;
+  return `Oi, Maria Luiza! Tudo bem? Queria agendar ${servicePhrase}${detailText}. Tem algum horário livre?`;
 }
 
 const bookingDialog = document.querySelector(".booking-dialog");
@@ -78,6 +81,58 @@ document.querySelectorAll("[data-service]").forEach((link) => {
     });
   }
 });
+
+const portfolioCarousel = document.querySelector("[data-carousel]");
+
+if (portfolioCarousel) {
+  const portfolioTrack = portfolioCarousel.querySelector("[data-carousel-track]");
+  const portfolioSlides = Array.from(portfolioTrack.children);
+  const portfolioViewport = portfolioCarousel.querySelector("[data-carousel-viewport]");
+  const previousButton = portfolioCarousel.querySelector("[data-carousel-prev]");
+  const nextButton = portfolioCarousel.querySelector("[data-carousel-next]");
+  const portfolioStatus = portfolioCarousel.querySelector("[data-carousel-status]");
+  const totalImages = portfolioCarousel.querySelectorAll(".portfolio-card").length;
+  let activeSlide = 0;
+  let pointerStartX = null;
+
+  function showPortfolioSlide(index) {
+    activeSlide = Math.max(0, Math.min(index, portfolioSlides.length - 1));
+    portfolioTrack.style.transform = `translateX(-${activeSlide * 100}%)`;
+    portfolioSlides.forEach((slide, slideIndex) => {
+      slide.setAttribute("aria-hidden", String(slideIndex !== activeSlide));
+    });
+
+    const firstImage = activeSlide * 3 + 1;
+    const lastImage = Math.min(firstImage + 2, totalImages);
+    portfolioStatus.textContent = `${firstImage}–${lastImage} / ${totalImages}`;
+    previousButton.disabled = activeSlide === 0;
+    nextButton.disabled = activeSlide === portfolioSlides.length - 1;
+  }
+
+  previousButton.addEventListener("click", () => showPortfolioSlide(activeSlide - 1));
+  nextButton.addEventListener("click", () => showPortfolioSlide(activeSlide + 1));
+
+  portfolioViewport.addEventListener("pointerdown", (event) => {
+    pointerStartX = event.isPrimary && event.pointerType !== "mouse" ? event.clientX : null;
+  });
+
+  portfolioViewport.addEventListener("pointerup", (event) => {
+    if (pointerStartX === null) return;
+
+    const distance = event.clientX - pointerStartX;
+    pointerStartX = null;
+
+    if (Math.abs(distance) >= 45) {
+      showPortfolioSlide(activeSlide + (distance < 0 ? 1 : -1));
+    }
+  });
+
+  portfolioViewport.addEventListener("pointercancel", () => {
+    pointerStartX = null;
+  });
+
+  showPortfolioSlide(0);
+}
 
 document.querySelector("[data-current-year]").textContent = String(new Date().getFullYear());
 

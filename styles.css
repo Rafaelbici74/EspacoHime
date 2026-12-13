@@ -422,58 +422,49 @@ h2 em {
   font-size: 12px;
 }
 
-.portfolio-grid {
+.portfolio-carousel__viewport {
+  overflow: hidden;
+  touch-action: pan-y;
+}
+
+.portfolio-carousel__track {
+  display: flex;
+  width: 100%;
+  transition: transform .65s cubic-bezier(.22, .61, .36, 1);
+}
+
+.portfolio-slide {
   display: grid;
-  grid-template-columns: 1.04fr .96fr .96fr;
-  grid-template-rows: 232px 210px;
+  flex: 0 0 100%;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
   gap: 20px;
-  align-items: stretch;
+}
+
+.portfolio-slide--last {
+  grid-template-columns: repeat(6, minmax(0, 1fr));
+}
+
+.portfolio-slide--last .portfolio-card {
+  grid-column: span 2;
+}
+
+.portfolio-slide--last .portfolio-card:first-child {
+  grid-column: 2 / span 2;
 }
 
 .portfolio-card {
   position: relative;
   min-width: 0;
+  aspect-ratio: .76;
   margin: 0;
   overflow: hidden;
   background: var(--pink-pale);
-}
-
-.portfolio-card--tall {
-  grid-row: 1 / 3;
-}
-
-.portfolio-card--offset {
-  grid-column: 2;
-  grid-row: 1 / 3;
-  margin-top: 28px;
-  margin-bottom: 0;
-}
-
-.portfolio-card--short {
-  grid-column: 3;
-  grid-row: 1;
-}
-
-.portfolio-card--last {
-  grid-row: 2;
 }
 
 .portfolio-card img {
   height: 100%;
   object-fit: cover;
   transition: transform .55s cubic-bezier(.2, .7, .2, 1);
-}
-
-.portfolio-card--tall img {
-  object-position: 50% 43%;
-}
-
-.portfolio-card--offset img {
-  object-position: 50% 54%;
-}
-
-.portfolio-card--short img {
-  object-position: 50% 44%;
 }
 
 .portfolio-card:hover img {
@@ -505,6 +496,52 @@ h2 em {
 .portfolio-card figcaption span:first-child {
   letter-spacing: .09em;
   text-transform: uppercase;
+}
+
+.portfolio-carousel__controls {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 18px;
+  margin-top: 22px;
+}
+
+.portfolio-carousel__button {
+  display: grid;
+  width: 40px;
+  height: 40px;
+  place-items: center;
+  border: 1px solid var(--line);
+  color: var(--ink);
+  background: transparent;
+  cursor: pointer;
+  transition: color .2s ease, background-color .2s ease, border-color .2s ease;
+}
+
+.portfolio-carousel__button:hover:not(:disabled) {
+  border-color: var(--ink);
+  color: white;
+  background: var(--ink);
+}
+
+.portfolio-carousel__button:disabled {
+  color: var(--muted);
+  cursor: not-allowed;
+  opacity: .5;
+}
+
+.portfolio-carousel__button span {
+  font-size: 19px;
+  line-height: 1;
+}
+
+.portfolio-carousel__status {
+  min-width: 62px;
+  margin: 0;
+  color: var(--muted);
+  font-size: 10px;
+  text-align: center;
+  font-variant-numeric: tabular-nums;
 }
 
 .portfolio__link {
@@ -639,6 +676,13 @@ h2 em {
   font-size: 25px;
   font-weight: 400;
   line-height: 1.2;
+}
+
+.service-group__logo {
+  display: block;
+  width: 34px;
+  height: 34px;
+  object-fit: cover;
 }
 
 .service-group__flower {
@@ -1024,8 +1068,7 @@ h2 em {
     width: 100%;
   }
 
-  .portfolio-grid {
-    grid-template-rows: 190px 180px;
+  .portfolio-slide {
     gap: 14px;
   }
 
@@ -1261,47 +1304,30 @@ h2 em {
     font-size: 11px;
   }
 
-  .portfolio-grid {
-    grid-template-columns: 1.08fr .92fr;
-    grid-template-rows: 220px 165px 165px;
-    gap: 10px;
-  }
-
-  .portfolio-card--tall {
-    grid-column: 1;
-    grid-row: 1 / 3;
-  }
-
-  .portfolio-card--offset {
-    grid-column: 2;
-    grid-row: 1 / 3;
-    margin-top: 20px;
-  }
-
-  .portfolio-card--short {
-    grid-column: 1;
-    grid-row: 3;
-  }
-
-  .portfolio-card--last {
-    grid-column: 2;
-    grid-row: 3;
+  .portfolio-slide {
+    gap: 8px;
   }
 
   .portfolio-card figcaption {
-    right: 9px;
-    bottom: 8px;
-    left: 9px;
-    display: block;
-    font-size: 8px;
-  }
-
-  .portfolio-card figcaption span {
-    display: block;
+    right: 5px;
+    bottom: 6px;
+    left: 5px;
+    justify-content: flex-start;
+    font-size: 6px;
   }
 
   .portfolio-card figcaption span + span {
-    margin-top: 2px;
+    display: none;
+  }
+
+  .portfolio-carousel__controls {
+    gap: 14px;
+    margin-top: 16px;
+  }
+
+  .portfolio-carousel__button {
+    width: 38px;
+    height: 38px;
   }
 
   .portfolio__link {
@@ -1371,6 +1397,11 @@ h2 em {
 
   .service-group__top h3 {
     font-size: 22px;
+  }
+
+  .service-group__logo {
+    width: 25px;
+    height: 25px;
   }
 
   .service-group__flower {
