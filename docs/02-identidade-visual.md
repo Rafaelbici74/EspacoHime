@@ -1,0 +1,44 @@
+# 02 — Identidade visual e componentes
+
+## Direção visual
+
+Editorial, delicada e contemporânea: espaço em branco, tipografia expressiva, fotografia de portfólio e poucos elementos decorativos. Evite uma aparência de catálogo congestionado ou um card para cada variação do mesmo serviço.
+
+## Cores
+
+- Cor principal da marca: `#F5B4C9`.
+- Rosa profundo de apoio: `#D87C9B`.
+- Fundo claro: `#FBF8F4` / `#FFFDFA`.
+- Texto principal: `#302423`.
+- Texto secundário: `#776A67`.
+- Verde de contraste para Instagram: `#335747`.
+
+Defina cores como propriedades CSS customizadas em `:root`. Não espalhe valores de marca sem token; introduza um token novo somente para um papel visual distinto. Verifique contraste do texto e estados interativos, especialmente sobre rosa.
+
+## Tipografia
+
+- Títulos: Playfair Display, com serifas e peso regular.
+- Texto funcional e navegação: DM Sans.
+- Fontes web são aprimoramento: mantenha fallbacks locais e layout legível caso Google Fonts não carregue.
+- Use hierarquia semântica coerente, com um `h1` principal e títulos de seção em `h2`.
+
+## Forma e ritmo
+
+- Prefira cantos retos ou discretos; círculos ficam reservados a selos ou ícones pontuais.
+- Use filetes finos, composição assimétrica controlada e espaçamento generoso.
+- Mantenha uma largura de conteúdo consistente, grids alinhados e respiros proporcionais.
+- Botões precisam de área de toque adequada, foco visível e texto de ação inequívoco.
+- Evite sombras fortes, bordas arredondadas em excesso, carrosséis automáticos e animações que prejudiquem leitura.
+
+## Fotografia
+
+- A fotografia é conteúdo central: escolha imagens nítidas, preservando a cor real do trabalho.
+- Combine imagens da profissional com imagens de unhas em áreas e proporções diferentes; nunca deixe uma foto isolada sem função ou contexto.
+- Use `object-fit: cover` apenas com crop deliberado, `object-position` revisado por imagem e proporções estáveis.
+- Registre `alt` contextual para imagens informativas; para imagens puramente decorativas use `alt=""`.
+- Use `loading="lazy"` abaixo da dobra. Priorize apenas a imagem principal visível inicialmente.
+- Otimize imagens para produção sem substituir ou apagar os originais em `referencias/`.
+
+## Redes sociais
+
+A prévia do Instagram atual é uma composição local com imagens do portfólio. Ela não deve ser identificada como feed ao vivo nem como publicações recentes. O link direciona ao perfil oficial. Antes de oferecer posts embutidos ou um feed sincronizado, confirme autorização, viabilidade, políticas da Meta e comportamento em navegadores móveis.
