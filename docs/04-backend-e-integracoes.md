@@ -2,16 +2,15 @@
 
 ## Estado atual
 
-O projeto é apenas um protótipo frontend estático. Não existe backend, API, banco de dados, formulário, autenticação ou integração em tempo real. As ações de agendamento abrem o WhatsApp com uma mensagem para a pessoa selecionar/iniciar a conversa; não existe telefone comercial configurado e nenhum horário é reservado pelo site.
+O projeto é apenas um protótipo frontend estático. Não existe backend, API, banco de dados, formulário, autenticação ou integração em tempo real. As ações de agendamento abrem o WhatsApp comercial configurado com uma mensagem personalizada; nenhum horário é reservado pelo site.
 
-A seção do Instagram usa imagens locais como prévia de portfólio e um link externo ao perfil `@espaco.hime`. Não busca nem replica publicações automaticamente.
+A seção do Instagram é uma galeria editorial local com fotos distintas das outras seções e um link externo ao perfil `@espaco.hime`. Não busca nem replica publicações automaticamente. A grade já está preparada para receber fotos originais enviadas futuramente: substitua ou acrescente arquivos locais e atualize seus textos alternativos, sem repetir imagens usadas em outras partes do site. Feed ao vivo foi deixado fora do escopo atual.
 
 ## Configuração pendente
 
-- Solicitar o número oficial no padrão internacional (DDI + DDD + número) antes de direcionar links a uma conversa individual.
 - Validar com a profissional os textos, política de resposta/agendamento e horário exibido.
 - Definir se será usado fornecedor externo de agenda ou serviço próprio; não escolher armazenamento ou arquitetura antes de estabelecer requisitos.
-- Avaliar a possibilidade de usar integrações oficiais de Instagram/Meta, autorização, tokens, expiração, limites e manutenção.
+- Quando novas fotos forem recebidas, revisar a composição, os recortes mobile e a ausência de imagens repetidas antes de atualizar a galeria local.
 
 ## Diretrizes para implementação futura
 

@@ -7,8 +7,8 @@ Este arquivo registra os dados comerciais fornecidos para o protótipo. Confirme
 - Nome de divulgação: **Espaço Himê**.
 - Profissional: **Maria Luiza** (nome conforme material visual recebido).
 - Instagram: [`@espaco.hime`](https://www.instagram.com/espaco.hime/).
-- WhatsApp comercial: **pendente de confirmação**. Solicitar número com código do país, DDD e telefone antes de configurar um link direcionado.
-- Endereço/localidade: **pendente**.
+- WhatsApp comercial: **(18) 99758-1442**. Link internacional usado no site: `https://wa.me/5518997581442`.
+- Endereço: **Rua Tupinambaranas, 619, Clínica Gabriela, Tupã, São Paulo, Brasil**.
 - Política de agendamento, sinal, cancelamento, atrasos e formas de pagamento: **pendente**.
 
 ## Funcionamento
@@ -46,15 +46,17 @@ Valores em reais (R$), informados pela responsável pelo projeto:
 
 - Exiba aplicação e manutenção na mesma linha quando ambas têm preço confirmado.
 - Agrupe serviços de unhas e de maquiagem para evitar uma seção por modalidade.
-- Cada serviço oferece sua própria ação de contato com o nome do serviço no texto inicial do WhatsApp.
+- Cada serviço oferece sua própria ação de contato com o nome do serviço, modalidade e preço informado no texto inicial do WhatsApp.
+- Banho de gel, alongamento tradicional e alongamentos decorados permitem escolher aplicação ou manutenção antes de abrir o WhatsApp.
 - Exiba valores "a partir de" e as condições de orçamento sem sugerir preço final fixo.
 - Mantenha horários consistentes: segunda a sábado, 08h–12h e 14h–18h.
+- Exiba o endereço informado na seção de contato e use um link de busca no Google Maps sem presumir coordenadas ou ponto de entrada.
 
 ## Revisão necessária antes da publicação
 
-- [ ] Confirmar telefone oficial para WhatsApp e configurar número na URL.
+- [x] Número de WhatsApp informado e configurado: (18) 99758-1442.
 - [ ] Confirmar grafia/nome público e autorização de uso das imagens recebidas.
-- [ ] Confirmar localização e eventual necessidade de mapa.
+- [x] Endereço informado: Rua Tupinambaranas, 619, Clínica Gabriela, Tupã, São Paulo, Brasil.
 - [ ] Confirmar preços, duração estimada, condições de manutenção e valores de serviços não listados.
 - [ ] Confirmar política de agendamento, cancelamento, atraso, sinal e pagamento.
-- [ ] Confirmar se o Instagram deve mostrar perfil externo, embeds aprovados ou outro formato.
+- [x] Instagram mantido como galeria local com imagens não repetidas; o feed ao vivo fica fora do escopo atual.

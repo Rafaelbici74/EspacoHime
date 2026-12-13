@@ -34,6 +34,7 @@ Defina cores como propriedades CSS customizadas em `:root`. Não espalhe valores
 
 - A fotografia é conteúdo central: escolha imagens nítidas, preservando a cor real do trabalho.
 - Combine imagens da profissional com imagens de unhas em áreas e proporções diferentes; nunca deixe uma foto isolada sem função ou contexto.
+- Use cada arquivo de imagem uma única vez no site. Se uma foto já aparece no portfólio ou em outra seção, escolha outra imagem para a galeria do Instagram.
 - Use `object-fit: cover` apenas com crop deliberado, `object-position` revisado por imagem e proporções estáveis.
 - Registre `alt` contextual para imagens informativas; para imagens puramente decorativas use `alt=""`.
 - Use `loading="lazy"` abaixo da dobra. Priorize apenas a imagem principal visível inicialmente.
@@ -41,4 +42,4 @@ Defina cores como propriedades CSS customizadas em `:root`. Não espalhe valores
 
 ## Redes sociais
 
-A prévia do Instagram atual é uma composição local com imagens do portfólio. Ela não deve ser identificada como feed ao vivo nem como publicações recentes. O link direciona ao perfil oficial. Antes de oferecer posts embutidos ou um feed sincronizado, confirme autorização, viabilidade, políticas da Meta e comportamento em navegadores móveis.
+A seção do Instagram é uma galeria editorial local, com fotos distintas das demais seções e link para o perfil oficial; não representa publicações recentes nem um feed ao vivo. Quando novas fotos forem enviadas, substitua ou acrescente imagens nessa grade, atualizando texto alternativo e dimensões, sem reutilizar arquivos já exibidos no site. Uma integração oficial só deve ser planejada se for solicitada futuramente.

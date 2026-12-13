@@ -13,7 +13,7 @@
     <link rel="stylesheet" href="styles.css">
     <script src="script.js" defer></script>
   </head>
-  <body>
+  <body data-whatsapp-number="5518997581442">
     <a class="skip-link" href="#conteudo">Pular para o conteúdo</a>
 
     <div class="announcement">
@@ -80,7 +80,7 @@
       </section>
 
       <section class="portfolio section-wrap" id="trabalhos" aria-labelledby="portfolio-title">
-        <div class="section-heading">
+        <div class="section-heading" data-reveal>
           <div>
             <p class="eyebrow"><span class="eyebrow__line"></span> Feito à mão, com carinho</p>
             <h2 id="portfolio-title">Pequenos detalhes.<br><em>Grandes expressões.</em></h2>
@@ -88,7 +88,7 @@
           <p class="section-heading__aside">Cada criação é única. Um pouco de inspiração para a sua próxima visita.</p>
         </div>
 
-        <div class="portfolio-grid">
+        <div class="portfolio-grid" data-reveal>
           <figure class="portfolio-card portfolio-card--tall">
             <img src="referencias/unhas/Alongamento_decorado_básico.jpeg" alt="Alongamento decorado com detalhes delicados em vermelho" loading="lazy" width="720" height="1280">
             <figcaption><span>01 / Nail art</span><span>Detalhes que encantam</span></figcaption>
@@ -110,11 +110,12 @@
       </section>
 
       <section class="about" id="sobre" aria-labelledby="about-title">
-        <div class="about__image">
-          <img src="referencias/ftProfissionalSemFundo/ftLongeDescontraida.jpeg" alt="Maria Luiza segurando uma criação de nail art" loading="lazy" width="1110" height="1280">
+        <div class="about__image" data-reveal>
+          <img class="about__background" src="referencias/ftProfissionalComFundo/IMG_9095.jpg.jpeg" alt="Retrato da profissional em uma produção de beleza" loading="lazy" width="3200" height="2400">
+          <img class="about__portrait" src="referencias/ftProfissionalSemFundo/ftLongeDescontraida.jpeg" alt="" aria-hidden="true" loading="lazy" width="1110" height="1280">
           <span class="about__image-tag">CRIATIVIDADE EM CADA TRAÇO</span>
         </div>
-        <div class="about__copy">
+        <div class="about__copy" data-reveal>
           <p class="eyebrow"><span class="eyebrow__line"></span> Prazer, sou a Maria Luiza</p>
           <h2 id="about-title">Beleza é se sentir<br><em>bem na própria pele.</em></h2>
           <p>O Espaço Himê é um lugar para transformar momentos de cuidado em experiências leves, criativas e só suas. Aqui, cada escolha — da cor ao último detalhe — começa com uma conversa.</p>
@@ -125,14 +126,14 @@
       </section>
 
       <section class="services section-wrap" id="servicos" aria-labelledby="services-title">
-        <div class="section-heading section-heading--center">
+        <div class="section-heading section-heading--center" data-reveal>
           <p class="eyebrow"><span class="eyebrow__line"></span> Um menu pensado para você</p>
           <h2 id="services-title">Escolha seu próximo<br><em>momento Himê.</em></h2>
           <p class="section-heading__description">Veja os serviços e valores. Toque em agendar para conversar sobre seu horário e sua ideia.</p>
         </div>
 
         <div class="service-groups">
-          <section class="service-group" aria-labelledby="nails-title">
+          <section class="service-group" aria-labelledby="nails-title" data-reveal>
             <div class="service-group__top">
               <span class="service-group__number">01</span>
               <div>
@@ -147,48 +148,48 @@
                   <h4>Banho de gel</h4>
                   <p>Aplicação <strong>R$ 105</strong><span>·</span> Manutenção <strong>R$ 85</strong></p>
                 </div>
-                <a class="service-item__link" href="https://wa.me/" data-service="Banho de gel" aria-label="Agendar banho de gel pelo WhatsApp">Agendar <span aria-hidden="true">↗</span></a>
+                <a class="service-item__link" href="https://wa.me/" data-service="Banho de gel" data-application-price="R$ 105" data-maintenance-price="R$ 85" aria-label="Escolher aplicação ou manutenção de banho de gel">Agendar <span aria-hidden="true">↗</span></a>
               </article>
               <article class="service-item">
                 <div class="service-item__details">
                   <h4>Alongamento tradicional</h4>
                   <p>Aplicação <strong>R$ 145</strong><span>·</span> Manutenção <strong>R$ 110</strong></p>
                 </div>
-                <a class="service-item__link" href="https://wa.me/" data-service="Alongamento tradicional" aria-label="Agendar alongamento tradicional pelo WhatsApp">Agendar <span aria-hidden="true">↗</span></a>
+                <a class="service-item__link" href="https://wa.me/" data-service="Alongamento tradicional" data-application-price="R$ 145" data-maintenance-price="R$ 110" aria-label="Escolher aplicação ou manutenção de alongamento tradicional">Agendar <span aria-hidden="true">↗</span></a>
               </article>
               <article class="service-item">
                 <div class="service-item__details">
                   <h4>Alongamento decorado simples</h4>
                   <p>Aplicação <strong>R$ 175</strong></p>
                 </div>
-                <a class="service-item__link" href="https://wa.me/" data-service="Alongamento decorado simples" aria-label="Agendar alongamento decorado simples pelo WhatsApp">Agendar <span aria-hidden="true">↗</span></a>
+                <a class="service-item__link" href="https://wa.me/" data-service="Alongamento decorado simples" data-application-price="R$ 175" data-maintenance-price="A partir de R$ 150" aria-label="Escolher aplicação ou manutenção de alongamento decorado simples">Agendar <span aria-hidden="true">↗</span></a>
               </article>
               <article class="service-item">
                 <div class="service-item__details">
                   <h4>Alongamento decorado intermediário</h4>
                   <p>Aplicação <strong>R$ 205</strong></p>
                 </div>
-                <a class="service-item__link" href="https://wa.me/" data-service="Alongamento decorado intermediário" aria-label="Agendar alongamento decorado intermediário pelo WhatsApp">Agendar <span aria-hidden="true">↗</span></a>
+                <a class="service-item__link" href="https://wa.me/" data-service="Alongamento decorado intermediário" data-application-price="R$ 205" data-maintenance-price="A partir de R$ 150" aria-label="Escolher aplicação ou manutenção de alongamento decorado intermediário">Agendar <span aria-hidden="true">↗</span></a>
               </article>
               <article class="service-item">
                 <div class="service-item__details">
                   <h4>Alongamento decorado avançado</h4>
                   <p>Aplicação <strong>R$ 225</strong></p>
                 </div>
-                <a class="service-item__link" href="https://wa.me/" data-service="Alongamento decorado avançado" aria-label="Agendar alongamento decorado avançado pelo WhatsApp">Agendar <span aria-hidden="true">↗</span></a>
+                <a class="service-item__link" href="https://wa.me/" data-service="Alongamento decorado avançado" data-application-price="R$ 225" data-maintenance-price="A partir de R$ 150" aria-label="Escolher aplicação ou manutenção de alongamento decorado avançado">Agendar <span aria-hidden="true">↗</span></a>
               </article>
               <article class="service-item">
                 <div class="service-item__details">
                   <h4>Manutenção de alongamento decorado</h4>
                   <p>A partir de <strong>R$ 150</strong></p>
                 </div>
-                <a class="service-item__link" href="https://wa.me/" data-service="Manutenção de alongamento decorado" aria-label="Consultar manutenção de alongamento decorado pelo WhatsApp">Consultar <span aria-hidden="true">↗</span></a>
+                <a class="service-item__link" href="https://wa.me/" data-service="Manutenção de alongamento decorado" data-price="A partir de R$ 150" data-booking-kind="maintenance" aria-label="Consultar manutenção de alongamento decorado pelo WhatsApp">Consultar <span aria-hidden="true">↗</span></a>
               </article>
             </div>
             <p class="service-group__note">O nível e o valor da manutenção decorada são definidos conforme a complexidade e a quantidade de detalhes escolhidos.</p>
           </section>
 
-          <section class="service-group service-group--makeup" aria-labelledby="makeup-title">
+          <section class="service-group service-group--makeup" aria-labelledby="makeup-title" data-reveal>
             <div class="service-group__top">
               <span class="service-group__number">02</span>
               <div>
@@ -203,21 +204,21 @@
                   <h4>Maquiagem social</h4>
                   <p><strong>R$ 140</strong></p>
                 </div>
-                <a class="service-item__link" href="https://wa.me/" data-service="Maquiagem social" aria-label="Agendar maquiagem social pelo WhatsApp">Agendar <span aria-hidden="true">↗</span></a>
+                <a class="service-item__link" href="https://wa.me/" data-service="Maquiagem social" data-price="R$ 140" aria-label="Agendar maquiagem social pelo WhatsApp">Agendar <span aria-hidden="true">↗</span></a>
               </article>
               <article class="service-item">
                 <div class="service-item__details">
                   <h4>Maquiagem social elaborada</h4>
                   <p><strong>R$ 180</strong></p>
                 </div>
-                <a class="service-item__link" href="https://wa.me/" data-service="Maquiagem social elaborada" aria-label="Agendar maquiagem social elaborada pelo WhatsApp">Agendar <span aria-hidden="true">↗</span></a>
+                <a class="service-item__link" href="https://wa.me/" data-service="Maquiagem social elaborada" data-price="R$ 180" aria-label="Agendar maquiagem social elaborada pelo WhatsApp">Agendar <span aria-hidden="true">↗</span></a>
               </article>
               <article class="service-item">
                 <div class="service-item__details">
                   <h4>Maquiagem artística</h4>
                   <p>A partir de <strong>R$ 200</strong></p>
                 </div>
-                <a class="service-item__link" href="https://wa.me/" data-service="Maquiagem artística" aria-label="Pedir orçamento de maquiagem artística pelo WhatsApp">Orçamento <span aria-hidden="true">↗</span></a>
+                <a class="service-item__link" href="https://wa.me/" data-service="Maquiagem artística" data-price="A partir de R$ 200" data-booking-kind="quote" aria-label="Pedir orçamento de maquiagem artística pelo WhatsApp">Orçamento <span aria-hidden="true">↗</span></a>
               </article>
             </div>
             <p class="service-group__note">Na maquiagem artística, o orçamento é personalizado conforme a proposta, a complexidade e os materiais utilizados.</p>
@@ -230,19 +231,19 @@
       </section>
 
       <section class="instagram" id="instagram" aria-labelledby="instagram-title">
-        <div class="instagram__intro">
+        <div class="instagram__intro" data-reveal>
           <p class="eyebrow"><span class="eyebrow__line"></span> Um pouco mais de perto</p>
           <h2 id="instagram-title">O universo Himê<br>também está no <em>Instagram.</em></h2>
           <p>Inspirações, detalhes e novas criações — acompanhe o perfil para ver as publicações mais recentes.</p>
           <a class="button button--light" href="https://www.instagram.com/espaco.hime/" target="_blank" rel="noopener noreferrer">Seguir @espaco.hime <span aria-hidden="true">↗</span></a>
         </div>
-        <div class="instagram__grid" aria-label="Prévia visual do portfólio do Espaço Himê">
+        <div class="instagram__grid" aria-label="Prévia visual do portfólio do Espaço Himê" data-reveal>
           <a class="instagram-tile instagram-tile--large" href="https://www.instagram.com/espaco.hime/" target="_blank" rel="noopener noreferrer" aria-label="Ver o perfil do Espaço Himê no Instagram">
             <img src="referencias/unhas/Alongamento_tradicional.jpeg" alt="Inspiração: alongamento tradicional" loading="lazy" width="720" height="1280">
             <span aria-hidden="true">↗</span>
           </a>
           <a class="instagram-tile" href="https://www.instagram.com/espaco.hime/" target="_blank" rel="noopener noreferrer" aria-label="Ver o perfil do Espaço Himê no Instagram">
-            <img src="referencias/unhas/Alongamento_decorado_básico.jpeg" alt="Inspiração: nail art delicada" loading="lazy" width="720" height="1280">
+            <img src="referencias/ftProfissionalComFundo/IMG_8878.jpg.jpeg" alt="Maria Luiza em produção de beleza com nail art" loading="lazy" width="3200" height="2400">
             <span aria-hidden="true">↗</span>
           </a>
           <a class="instagram-tile" href="https://www.instagram.com/espaco.hime/" target="_blank" rel="noopener noreferrer" aria-label="Ver o perfil do Espaço Himê no Instagram">
@@ -250,21 +251,52 @@
             <span aria-hidden="true">↗</span>
           </a>
         </div>
-        <p class="instagram__disclaimer">Prévia visual com imagens do portfólio — publicações do Instagram no perfil oficial.</p>
+        <p class="instagram__disclaimer">Galeria local, sem repetição das fotos das outras seções. Este espaço pode receber novas fotos; não exibe publicações sincronizadas.</p>
       </section>
 
       <section class="contact" aria-labelledby="contact-title">
-        <div>
+        <div data-reveal>
           <p class="eyebrow"><span class="eyebrow__line"></span> Seu próximo momento começa aqui</p>
           <h2 id="contact-title">Vamos pensar<br>no seu <em>próximo look?</em></h2>
         </div>
-        <div class="contact__action">
+        <div class="contact__action" data-reveal>
           <p>Escolha seu serviço e fale comigo pelo WhatsApp. Juntas, encontramos o melhor horário.</p>
           <a class="button button--dark" href="#servicos">Ver serviços e agendar <span aria-hidden="true">↗</span></a>
           <span>Segunda a sábado · 08h–12h e 14h–18h</span>
+          <a class="contact__phone" href="https://wa.me/5518997581442" target="_blank" rel="noopener noreferrer">WhatsApp · (18) 99758-1442 <span aria-hidden="true">↗</span></a>
+          <address class="contact__location">
+            <span>Onde me encontrar</span>
+            <a href="https://www.google.com/maps/search/?api=1&amp;query=Rua+Tupinambaranas+619%2C+Cl%C3%ADnica+Gabriela%2C+Tup%C3%A3%2C+SP%2C+Brasil" target="_blank" rel="noopener noreferrer">
+              Rua Tupinambaranas, 619<br>Clínica Gabriela · Tupã, SP
+              <span aria-hidden="true">↗</span>
+            </a>
+          </address>
         </div>
       </section>
     </main>
+
+    <dialog class="booking-dialog" aria-labelledby="booking-dialog-title">
+      <div class="booking-dialog__card">
+        <button class="booking-dialog__close" type="button" aria-label="Fechar opções de agendamento">×</button>
+        <p class="eyebrow"><span class="eyebrow__line"></span> Um detalhe importante <span aria-hidden="true">✿</span></p>
+        <h2 id="booking-dialog-title">Qual opção combina<br>com seu momento?</h2>
+        <p class="booking-dialog__service" data-booking-service></p>
+        <div class="booking-dialog__choices">
+          <a class="booking-dialog__choice" data-booking-choice="application" href="#" target="_blank" rel="noopener noreferrer">
+            <span>Aplicação</span>
+            <strong data-choice-price></strong>
+            <span class="booking-dialog__arrow" aria-hidden="true">↗</span>
+          </a>
+          <a class="booking-dialog__choice" data-booking-choice="maintenance" href="#" target="_blank" rel="noopener noreferrer">
+            <span>Manutenção</span>
+            <strong data-choice-price></strong>
+            <span class="booking-dialog__arrow" aria-hidden="true">↗</span>
+          </a>
+        </div>
+        <p class="booking-dialog__note">Toque na opção desejada para conversar sobre horários pelo WhatsApp.</p>
+        <span class="booking-dialog__flower" aria-hidden="true">✿</span>
+      </div>
+    </dialog>
 
     <footer class="site-footer">
       <a class="wordmark wordmark--footer" href="#inicio" aria-label="Espaço Himê, voltar ao início">

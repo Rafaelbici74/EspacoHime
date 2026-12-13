@@ -9,9 +9,9 @@ O protótipo atual é estático e não requer instalação de dependências:
 1. Abra `index.html` diretamente no navegador; ou
 2. Sirva a pasta raiz com qualquer servidor HTTP estático.
 
-Inclui navegação responsiva, galeria com as imagens de `referencias/`, serviços com preços e links de WhatsApp com mensagem inicial preenchida. Como o número comercial ainda não foi fornecido, o WhatsApp abre a conversa/seleção de contato sem direcionar a um número específico.
+Inclui navegação responsiva, galeria com as imagens de `referencias/`, serviços com preços e links de WhatsApp direcionados ao número comercial informado. Cada serviço compõe uma mensagem própria; unhas com aplicação e manutenção exibem uma escolha antes de abrir a conversa.
 
-A seção do Instagram é uma prévia visual feita com imagens locais e um link para o perfil oficial; ela não busca publicações em tempo real. A integração oficial exige uma solução compatível com as regras e credenciais da plataforma.
+A seção do Instagram é uma galeria editorial local, com imagens distintas das outras áreas e link para o perfil oficial. Não busca publicações em tempo real; a grade pode receber as próximas fotos enviadas sem repetir imagens já usadas no site.
 
 ## Estrutura
 
@@ -25,12 +25,13 @@ Leia primeiro o [índice da documentação](docs/README.md). Os dados de serviç
 
 ## Próximas etapas antes da publicação
 
-- Confirmar o número de WhatsApp com DDI e DDD.
-- Confirmar localização/endereço, política de agendamento e eventuais condições comerciais.
+- Confirmar política de agendamento e eventuais condições comerciais.
 - Revisar valores, serviços, textos e autorização de uso das imagens com a profissional.
-- Decidir se o Instagram ficará como link para o perfil, incorporações oficiais ou integração de feed aprovada.
+- Atualizar a galeria do Instagram quando novas fotos forem enviadas, mantendo imagens únicas e revisando os recortes em mobile.
 - Escolher hospedagem e, se necessário, definir arquitetura de backend/agendamento.
+
+WhatsApp comercial informado: **(18) 99758-1442**. O endereço informado para o protótipo é Rua Tupinambaranas, 619, Clínica Gabriela, Tupã, São Paulo; a seção de contato inclui atalhos para o WhatsApp e para buscar o local no Google Maps.
 
 ## Tecnologias do protótipo
 
-HTML semântico, CSS responsivo e JavaScript nativo, sem bibliotecas ou chamadas a serviços externos.
+HTML semântico, CSS responsivo e JavaScript nativo, sem dependências nem chamadas a APIs no protótipo. Há links externos para WhatsApp, Instagram, Google Maps e Google Fonts.
