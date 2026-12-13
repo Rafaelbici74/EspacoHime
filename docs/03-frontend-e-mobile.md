@@ -26,6 +26,8 @@
 - Respeite `prefers-reduced-motion`; animação não pode ser requisito para compreender conteúdo.
 - Escreva texto alternativo que descreva o conteúdo sem adivinhar o que a fotografia não mostra.
 - Carrosséis devem ter controles de teclado/toque, estado anunciado por tecnologia assistiva, quantidade visível coerente e nenhuma reprodução automática.
+- Em telas pequenas, preserve três fotos por etapa em duas colunas, centralizando a terceira; priorize imagens legíveis e sem legendas sobrepostas.
+- Reúna WhatsApp, Instagram, horários e endereço em um único bloco final de contato, sem repetir chamadas para a mesma ação.
 
 ## Imagens e performance
 

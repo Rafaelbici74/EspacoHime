@@ -9,11 +9,11 @@ O protótipo atual é estático e não requer instalação de dependências:
 1. Abra `index.html` diretamente no navegador; ou
 2. Sirva a pasta raiz com qualquer servidor HTTP estático.
 
-Inclui navegação responsiva, carrossel manual de portfólio com três fotos por etapa, serviços com preços e links de WhatsApp direcionados ao número comercial informado. O carrossel aceita controles e gesto de deslizar, sem reprodução automática. Cada serviço compõe uma mensagem própria; unhas com aplicação e manutenção exibem uma escolha antes de abrir a conversa.
+Inclui navegação responsiva, carrossel manual de portfólio com três fotos por etapa, serviços com preços e links de WhatsApp direcionados ao número comercial informado. No mobile, as fotos ficam maiores em uma composição de duas colunas, com a terceira centralizada. Os controles contam as etapas, aceitam gesto de deslizar e não reproduzem automaticamente.
 
 A seção do Instagram é uma galeria editorial local, com imagens distintas das outras áreas e link para o perfil oficial. Não busca publicações em tempo real; a grade pode receber as próximas fotos enviadas sem repetir imagens já usadas no site.
 
-A logo oficial está no cabeçalho e no rodapé; o símbolo da mão também identifica a seção de unhas. A interface usa rosa e tons neutros; elementos visuais não devem cobrir textos ou ações.
+A logo escrita e o símbolo da mão ficam juntos no cabeçalho; a logo escrita também aparece no rodapé. O bloco final reúne WhatsApp, Instagram, horário e endereço, sem repetir chamadas de agendamento. A interface usa rosa e tons neutros; elementos visuais não devem cobrir textos ou ações.
 
 ## Estrutura
 

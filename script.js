@@ -91,7 +91,6 @@ if (portfolioCarousel) {
   const previousButton = portfolioCarousel.querySelector("[data-carousel-prev]");
   const nextButton = portfolioCarousel.querySelector("[data-carousel-next]");
   const portfolioStatus = portfolioCarousel.querySelector("[data-carousel-status]");
-  const totalImages = portfolioCarousel.querySelectorAll(".portfolio-card").length;
   let activeSlide = 0;
   let pointerStartX = null;
 
@@ -102,9 +101,9 @@ if (portfolioCarousel) {
       slide.setAttribute("aria-hidden", String(slideIndex !== activeSlide));
     });
 
-    const firstImage = activeSlide * 3 + 1;
-    const lastImage = Math.min(firstImage + 2, totalImages);
-    portfolioStatus.textContent = `${firstImage}–${lastImage} / ${totalImages}`;
+    const currentSlide = String(activeSlide + 1).padStart(2, "0");
+    const slideCount = String(portfolioSlides.length).padStart(2, "0");
+    portfolioStatus.textContent = `${currentSlide} / ${slideCount}`;
     previousButton.disabled = activeSlide === 0;
     nextButton.disabled = activeSlide === portfolioSlides.length - 1;
   }

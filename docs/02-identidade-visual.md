@@ -13,7 +13,7 @@ Editorial, delicada e contemporânea: espaço em branco, tipografia expressiva, 
 - Texto secundário: `#776A67`.
 
 Defina cores como propriedades CSS customizadas em `:root`. Não espalhe valores de marca sem token; introduza um token novo somente para um papel visual distinto. Verifique contraste do texto e estados interativos, especialmente sobre rosa.
-Use a logo oficial `Logo-Maria-Luiza-Lopes-3.png` no cabeçalho e no rodapé. Use o símbolo da mão `Logo-Maria-Luiza-Lopes-1.png` como identificação da seção de unhas. Mantenha rosa, tons claros e neutros escuros; não introduza verde.
+Use a logo escrita `Logo-Maria-Luiza-Lopes-3.png` e o símbolo da mão `Logo-Maria-Luiza-Lopes-1.png` juntos no cabeçalho; a logo escrita também aparece no rodapé. Não use o símbolo da mão na seção de serviços. Mantenha rosa, tons claros e neutros escuros; não introduza verde.
 
 ## Tipografia
 
@@ -41,7 +41,7 @@ Use a logo oficial `Logo-Maria-Luiza-Lopes-3.png` no cabeçalho e no rodapé. Us
 - Registre `alt` contextual para imagens informativas; para imagens puramente decorativas use `alt=""`.
 - Use `loading="lazy"` abaixo da dobra. Priorize apenas a imagem principal visível inicialmente.
 - Otimize imagens para produção sem substituir ou apagar os originais em `referencias/`.
-- Mostre o portfólio em etapas de três fotos, com controles acessíveis e gesto de deslizar em telas sensíveis ao toque. Não avance automaticamente e respeite `prefers-reduced-motion`.
+- Mostre o portfólio em etapas de três fotos, sem subtítulos sobre as imagens. Em telas pequenas, use duas colunas e centralize a terceira foto para manter os trabalhos visíveis. Inclua controles acessíveis e gesto de deslizar; não avance automaticamente e respeite `prefers-reduced-motion`.
 
 ## Redes sociais
 
