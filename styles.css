@@ -624,7 +624,7 @@ h2 em {
 
 .service-item__details h4 {
   margin: 0 0 3px;
-  font-size: 13px;
+  font-size: 15px;
   font-weight: 600;
   line-height: 1.4;
 }
@@ -1302,7 +1302,7 @@ h2 em {
   }
 
   .service-item__details h4 {
-    font-size: 12px;
+    font-size: 14px;
   }
 
   .service-item__details p {

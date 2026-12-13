@@ -38,12 +38,12 @@ function whatsappUrl(message) {
 function bookingMessage(service, kind, option, price) {
   if (kind === "quote") {
     const startingPrice = price ? ` Os valores começam em ${price.replace(/^A partir de\s*/i, "")}.` : "";
-    return `Oii, Maria Luiza! Tudo bem? 💕 Estou sonhando com uma ${service.toLowerCase()} e queria conversar sobre uma ideia que tive.${startingPrice} Posso te contar a proposta para você me ajudar com um orçamento? ✨`;
+    return `Oii, Malu! Tudo bem? 💕 Estou sonhando com uma ${service.toLowerCase()} e queria conversar sobre uma ideia que tive.${startingPrice} Posso te contar a proposta para você me ajudar com um orçamento? ✨`;
   }
 
   if (kind === "maintenance") {
     const startingPrice = price.replace(/^A partir de\s*/i, "");
-    return `Oii, Maria Luiza! Tudo bem? 💕 Queria agendar a manutenção do meu alongamento decorado para deixar minhas unhas lindas de novo. Vi que começa em ${startingPrice} e o valor varia conforme os detalhes. Posso te mandar uma foto para você avaliar? Tem algum horarinho disponível? ✨`;
+    return `Oii, Malu! Tudo bem? 💕 Queria agendar a manutenção do meu alongamento decorado para deixar minhas unhas lindas de novo. Vi que começa em ${startingPrice} e o valor varia conforme os detalhes. Posso te mandar uma foto para você avaliar? Tem algum horarinho disponível? ✨`;
   }
 
   const serviceName = service.toLowerCase().startsWith("hand spa")
@@ -54,7 +54,7 @@ function bookingMessage(service, kind, option, price) {
   const servicePhrase = serviceName.toLowerCase().startsWith("maquiagem")
     ? `uma ${serviceName}`
     : `um ${serviceName}`;
-  return `Oii, Maria Luiza! Tudo bem? 💕 Fiquei com muita vontade de fazer ${servicePhrase}${detailText}. Você teria um horarinho disponível para mim? ✨`;
+  return `Oii, Malu! Tudo bem? 💕 Fiquei com muita vontade de fazer ${servicePhrase}${detailText}. Você teria um horarinho disponível para mim? ✨`;
 }
 
 const bookingDialog = document.querySelector(".booking-dialog");
