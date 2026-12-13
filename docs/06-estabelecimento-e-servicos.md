@@ -34,6 +34,8 @@ Valores em reais (R$), informados pela responsável pelo projeto:
 | Maquiagem | Maquiagem social | R$ 140 | — |
 | Maquiagem | Maquiagem social elaborada | R$ 180 | — |
 | Maquiagem | Maquiagem artística | A partir de R$ 200 | Orçamento personalizado |
+| Hand Spa | Mãos de Seda | R$ 65 | — |
+| Hand Spa | Royal | R$ 115 | — |
 
 ### Observações comerciais
 
@@ -45,7 +47,7 @@ Valores em reais (R$), informados pela responsável pelo projeto:
 ## Uso na interface
 
 - Exiba aplicação e manutenção na mesma linha quando ambas têm preço confirmado.
-- Agrupe serviços de unhas e de maquiagem para evitar uma seção por modalidade.
+- Agrupe serviços de unhas, maquiagem e Hand Spa para evitar uma seção por modalidade.
 - Cada serviço oferece sua própria ação de contato com o nome do serviço, modalidade e preço informado no texto inicial do WhatsApp.
 - Banho de gel, alongamento tradicional e alongamentos decorados permitem escolher aplicação ou manutenção antes de abrir o WhatsApp.
 - Exiba valores "a partir de" e as condições de orçamento sem sugerir preço final fixo.

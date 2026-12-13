@@ -569,6 +569,16 @@ h2 em {
   background: var(--paper);
 }
 
+.service-group--hand-spa {
+  grid-column: 1 / -1;
+}
+
+.service-group--hand-spa .service-list {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  column-gap: 28px;
+}
+
 .service-group__top {
   display: grid;
   grid-template-columns: 35px 1fr 34px;
@@ -586,7 +596,7 @@ h2 em {
 
 .service-group__top .eyebrow {
   margin: 0 0 3px;
-  font-size: 8px;
+  font-size: 9px;
 }
 
 .service-group__top h3 {
@@ -604,7 +614,7 @@ h2 em {
 
 .service-item {
   display: flex;
-  min-height: 69px;
+  min-height: 73px;
   align-items: center;
   justify-content: space-between;
   gap: 12px;
@@ -614,7 +624,7 @@ h2 em {
 
 .service-item__details h4 {
   margin: 0 0 3px;
-  font-size: 11px;
+  font-size: 13px;
   font-weight: 600;
   line-height: 1.4;
 }
@@ -622,7 +632,7 @@ h2 em {
 .service-item__details p {
   margin: 0;
   color: var(--muted);
-  font-size: 9px;
+  font-size: 11px;
 }
 
 .service-item__details p span {
@@ -641,7 +651,7 @@ h2 em {
   gap: 6px;
   padding: 7px 0 7px 8px;
   color: #885364;
-  font-size: 9px;
+  font-size: 10px;
   font-weight: 600;
   text-decoration: none;
 }
@@ -653,7 +663,7 @@ h2 em {
 .service-group__note {
   margin: 15px 0 0;
   color: var(--muted);
-  font-size: 9px;
+  font-size: 10px;
   line-height: 1.7;
 }
 
@@ -1048,6 +1058,10 @@ h2 em {
     margin-top: 0;
   }
 
+  .service-group--hand-spa .service-list {
+    grid-template-columns: 1fr;
+  }
+
   .instagram {
     gap: 35px;
   }
@@ -1324,7 +1338,7 @@ h2 em {
   }
 
   .service-group__top .eyebrow {
-    font-size: 7px;
+    font-size: 8px;
   }
 
   .service-group__top h3 {
@@ -1336,17 +1350,17 @@ h2 em {
   }
 
   .service-item {
-    min-height: 66px;
+    min-height: 70px;
     gap: 4px;
     padding: 9px 0;
   }
 
   .service-item__details h4 {
-    font-size: 10px;
+    font-size: 12px;
   }
 
   .service-item__details p {
-    font-size: 8px;
+    font-size: 10px;
   }
 
   .service-item__details p span {
@@ -1356,15 +1370,15 @@ h2 em {
   .service-item__link {
     gap: 3px;
     padding-left: 4px;
-    font-size: 8px;
+    font-size: 9px;
   }
 
   .service-item__link span {
-    font-size: 12px;
+    font-size: 13px;
   }
 
   .service-group__note {
-    font-size: 8px;
+    font-size: 9px;
   }
 
   .service-group--makeup {
